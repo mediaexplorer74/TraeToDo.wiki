@@ -1,7 +1,8 @@
 # My Dialogue with Trae AI about Deepseek-like project "auto-generating"
 
 _Me_: Hi! Please create simple UWP app that uses Deepseek api. I need XAML + C# code. Note: I planned to use OpenRouter service (compatible with Deepseek api). Can you help to add more futures: API Key field on Settings Page and simplest data storage for api key parameter. Also use "Chat bubbles" UI for human-ai dialog. And , please add  loading indicator for DeepSeek "thinking" (api requests delay) + message timestamps... I am retro-coder. So, please make app code compatible with Windows SDK 15063 (for old sweet Windows 10 Mobile compatibility) :) I attached "app sketch" as design.png
-![Logo](Images/design.png)
+
+![](Images/design.png)
           
 _Trae builder_: I'll create a UWP app for DeepSeek API with chat bubbles UI, settings page for API key storage, loading indicator, and message timestamps, ensuring compatibility with Windows SDK 15063 for Windows 10 Mobile.
         
