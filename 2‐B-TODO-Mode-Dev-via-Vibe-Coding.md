@@ -60,13 +60,12 @@ Review
 
 I've implemented the following features in the TraeToDo application:
 
-1. 1.
-   SOLO Mode Integration :
+1.  SOLO Mode Integration :
    
    - Added a DispatcherTimer to MainPage.xaml.cs to periodically ask pre-defined questions when SOLO mode is enabled.
    - The interval for these questions is configurable via the SettingsPage .
    - The timer is initialized and updated based on the SOLO mode settings.
-2. 2.
-   Enhanced Mode Switching :
+
+2. Enhanced Mode Switching :
    
    - Modified the MenuButton_Click event handler in MainPage.xaml.cs to ensure the LoadingIndicator is hidden when switching between the "ChatToAI" and "Task List" views, providing a cleaner user experience.
