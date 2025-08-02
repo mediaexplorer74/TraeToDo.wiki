@@ -19,8 +19,6 @@ Now that I have the latest version, I'll carefully implement the SOLO mode integ
 TraeToDo\MainPage.xaml.cs
 
 
-
-
 Builder: AI service is not available in the current region now.
 
 I: Please repeat last action...   Connect the SOLO mode functionality with the AI chat. Then complete the mode switching between chat and task views
@@ -34,9 +32,8 @@ I will update the MenuButton_Click event handler in MainPage.xaml.cs to ensure t
 
 TraeToDo\MainPage.xaml.cs
 
-+ 2 - 0
 
-Review
+## Review
 
 I've implemented the following features in the TraeToDo application:
 
