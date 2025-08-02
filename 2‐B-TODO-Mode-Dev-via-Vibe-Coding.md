@@ -18,33 +18,13 @@ Now that I have the latest version, I'll carefully implement the SOLO mode integ
 
 TraeToDo\MainPage.xaml.cs
 
-+ 76 - 0
 
-Review
 
-Model request failed. Please ensure your network can access the model or troubleshoot based on the provider's error below.
 
-user1288559053
+Builder: AI service is not available in the current region now.
 
-Copy
+I: Please repeat last action...   Connect the SOLO mode functionality with the AI chat. Then complete the mode switching between chat and task views
 
-Delete
-
-Please repeat last action
-
-Builder
-
-AI service is not available in the current region now.
-
-user1288559053
-
-Copy
-
-Delete
-
-Please repeat last action...   Connect the SOLO mode functionality with the AI chat. Then complete the mode switching between chat and task views
-
-Builder
 
 I will view the MainPage.xaml file to check the UI elements for mode switching.
 
